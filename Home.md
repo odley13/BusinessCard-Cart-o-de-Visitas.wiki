@@ -1,3 +1,3 @@
-[Welcome to the BusinessCard-Cart-o-de-Visitas](https://www.youtube.com/watch?v=AN3CnW6IaNw) wiki!Uploading BusinessCard 2.mp4…
+[Welcome to the BusinessCard-Cart-o-de-Visitas](https://www.youtube.com/watch?v=AN3CnW6IaNw) 
 
 
